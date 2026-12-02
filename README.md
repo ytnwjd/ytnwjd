@@ -38,9 +38,9 @@
 
 ### 📝 Latest 3 Blog Posts 📝
 <!-- BLOG-POST-LIST:START -->
+- [[Git] 브랜치 따기부터 MR 리뷰까지, 협업할 때 쓰는 Git 명령어](https://ytnwjd.tistory.com/entry/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%94%B0%EA%B8%B0%EB%B6%80%ED%84%B0-MR-%EB%A6%AC%EB%B7%B0%EA%B9%8C%EC%A7%80-%ED%98%91%EC%97%85%ED%95%A0-%EB%95%8C-%EC%93%B0%EB%8A%94-Git-%EB%AA%85%EB%A0%B9%EC%96%B4)
+- [[General] Git 브랜치는 복사본이 아니다!](https://ytnwjd.tistory.com/entry/General-Git-%EB%B8%8C%EB%9E%9C%EC%B9%98%EB%8A%94-%EB%B3%B5%EC%82%AC%EB%B3%B8%EC%9D%B4-%EC%95%84%EB%8B%88%EB%8B%A4)
 - [[General] 네트워크로는 메시지를 정확히 한 번 보낼 수 없다.](https://ytnwjd.tistory.com/entry/General-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EB%A1%9C%EB%8A%94-%EB%A9%94%EC%8B%9C%EC%A7%80%EB%A5%BC-%EC%A0%95%ED%99%95%ED%9E%88-%ED%95%9C-%EB%B2%88-%EB%B3%B4%EB%82%BC-%EC%88%98-%EC%97%86%EB%8B%A4)
-- [[Network] JWT를 쓰면 로그아웃이 안 된다고?](https://ytnwjd.tistory.com/entry/Network-JWT%EB%A5%BC-%EC%93%B0%EB%A9%B4-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83%EC%9D%B4-%EC%95%88-%EB%90%9C%EB%8B%A4%EA%B3%A0)
-- [[Infra] Kafka는 메시지를 디스크에 저장하는데 왜 빠를까?](https://ytnwjd.tistory.com/entry/Infra-Kafka%EB%8A%94-%EB%A9%94%EC%8B%9C%EC%A7%80%EB%A5%BC-%EB%94%94%EC%8A%A4%ED%81%AC%EC%97%90-%EC%A0%80%EC%9E%A5%ED%95%98%EB%8A%94%EB%8D%B0-%EC%99%9C-%EB%B9%A0%EB%A5%BC%EA%B9%8C)
 <!-- BLOG-POST-LIST:END -->
 <br/>
 
